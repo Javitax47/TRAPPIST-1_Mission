@@ -51,6 +51,11 @@ configuration panel and adds:
 - **Animation controls** — Play/Pause toggle and Reset button
 - **Speed slider** — adjust animation speed from 10ms to 200ms per frame
 
+<p align="center">
+  <img src="pictures/legacy_run.gif" width="600" alt="CLI run demo">
+  <br><sub><em>CLI walkthrough — mission prompts through to the final result.</em></sub>
+</p>
+
 ---
 
 ## Project layout
@@ -73,6 +78,11 @@ configuration panel and adds:
 ├── Exoplanets.pptx        # Supporting presentation
 └── README.md
 ```
+
+<p align="center">
+  <img src="pictures/spacecraft_slide.png" width="600" alt="Spacecraft concept slide">
+  <br><sub><em>Spacecraft concept slide, from <code>Exoplanets.pptx</code>.</em></sub>
+</p>
 
 ---
 
@@ -130,6 +140,21 @@ the GUI and the CLI share one code path and produce identical numbers.
 The round-trip is dramatically slower because the return fuel mass is added
 to the outbound "dry mass" during the outbound optimisation, which starves
 the acceleration phase.
+
+<p align="center">
+  <img src="pictures/interstellar_simulation_plot.png" width="600" alt="Simulation plot">
+  <br><sub><em>Matplotlib output — velocity, distance and mass profiles over the mission.</em></sub>
+</p>
+
+<p align="center">
+  <img src="pictures/gui_oneway.gif" width="600" alt="GUI one-way demo">
+  <br><sub><em>GUI animation — one-way + magsail scenario.</em></sub>
+</p>
+
+<p align="center">
+  <img src="pictures/gui_roundtrip.gif" width="600" alt="GUI round-trip demo">
+  <br><sub><em>GUI animation — round-trip + magsail scenario.</em></sub>
+</p>
 
 ---
 
